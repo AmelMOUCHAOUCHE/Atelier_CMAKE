@@ -1,10 +1,10 @@
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include "./../include/calculator.h"
-
 int main(int argc, char *argv[]){
-	if (argc == 4)
+	if (argc == 3 && strcmp(argv[1], "car") == 0)
+	{
+		double r = _car(atof(argv[2]));
+		printf("%lf",r);
+	}
+	else if (argc == 4)
 	{
 	char* op = argv[1];
 	char* a = argv[2];
@@ -31,5 +31,3 @@ int main(int argc, char *argv[]){
 	else {printf("Erreur de parametres");}
 	return 0;
 }
-
-		
