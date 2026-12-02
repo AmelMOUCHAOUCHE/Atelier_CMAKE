@@ -1,3 +1,8 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "./../include/calculator.h"
+
 int main(int argc, char *argv[]){
 	if (argc == 3 && strcmp(argv[1], "car") == 0)
 	{
